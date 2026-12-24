@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Anushree-mishra01/leetcode/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/Anushree-mishra01/leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Anushree-mishra01/leetcode/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/Anushree-mishra01/leetcode/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Anushree-mishra01/leetcode/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/Anushree-mishra01/leetcode/tree/master/0836-rectangle-overlap) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Anushree-mishra01/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -424,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Anushree-mishra01/leetcode/tree/master/0319-bulb-switcher) |
 | [4062-transform-array-using-pair-operations](https://github.com/Anushree-mishra01/leetcode/tree/master/4062-transform-array-using-pair-operations) |
 ## Binary Indexed Tree
 |  |
