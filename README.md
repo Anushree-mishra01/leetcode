@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Anushree-mishra01/leetcode/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/Anushree-mishra01/leetcode/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Anushree-mishra01/leetcode/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Anushree-mishra01/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Anushree-mishra01/leetcode/tree/master/0836-rectangle-overlap) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Anushree-mishra01/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Anushree-mishra01/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/Anushree-mishra01/leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Anushree-mishra01/leetcode/tree/master/0090-subsets-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Anushree-mishra01/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Anushree-mishra01/leetcode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Anushree-mishra01/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Anushree-mishra01/leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -457,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Anushree-mishra01/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Anushree-mishra01/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/Anushree-mishra01/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/Anushree-mishra01/leetcode/tree/master/1267-count-servers-that-communicate) |
 ## Binary Tree
 |  |
@@ -466,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Anushree-mishra01/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/Anushree-mishra01/leetcode/tree/master/1267-count-servers-that-communicate) |
 ## Backtracking
 |  |
